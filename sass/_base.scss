@@ -26,6 +26,8 @@ Grey dark 3: #999
   --color-grey-dark-1: #333;
   --color-grey-dark-2: #777;
   --color-grey-dark-3: #999;
+
+  --shadow-dark: 0 2rem 6rem rgba(0, 0, 0, 0.3);
 }
 * {
   margin: 0;
@@ -51,8 +53,10 @@ body {
     var(--color-primary-light),
     var(--color-primary-dark)
   );
+  height: 100%;
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
   min-height: 100vh;
+  color: var(--color-grey-dark-2);
 }
